@@ -15,11 +15,14 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
+using System.Runtime.InteropServices;
+
 namespace net.r_eg.vsSBE.Events
 {
     /// <summary>
     /// Processing with MSBuild targets
     /// </summary>
+    [Guid("98564100-241E-4AB5-8B87-DB3C2523B71C")]
     public interface IModeTargets: ICommand
     {
 

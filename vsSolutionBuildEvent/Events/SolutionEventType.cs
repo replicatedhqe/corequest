@@ -44,5 +44,9 @@ namespace net.r_eg.vsSBE.Events
         /// The 'PRE' as deferred action of existing projects
         /// </summary>
         DeferredPre,
+        /// <summary>
+        /// CommandEvents from EnvDTE
+        /// </summary>
+        CommandEvent,
     }
 }

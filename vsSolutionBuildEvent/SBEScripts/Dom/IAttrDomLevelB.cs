@@ -15,11 +15,6 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-
 namespace net.r_eg.vsSBE.SBEScripts.Dom
 {
     public interface IAttrDomLevelB
@@ -28,6 +23,7 @@ namespace net.r_eg.vsSBE.SBEScripts.Dom
         /// Name of the parent specification
         /// </summary>
         string Parent { get; }
+
         /// <summary>
         /// Actual/real method name of the parent specification
         /// </summary>

@@ -40,11 +40,6 @@ namespace net.r_eg.vsSBE.CI.MSBuild
         public IDictionary<string, string> Properties;
 
         /// <summary>
-        /// Specifies raw Property from MSBuild Command-Line.
-        /// </summary>
-        public string PropertyCmdRaw;
-
-        /// <summary>
         /// The targets for msbuild job.
         /// </summary>
         public string Targets;
@@ -57,6 +52,6 @@ namespace net.r_eg.vsSBE.CI.MSBuild
         /// <summary>
         /// User-defined arguments to CIM manager.
         /// </summary>
-        public IDictionary<string, string> Args;
+        public KArgs Args;
     }
 }

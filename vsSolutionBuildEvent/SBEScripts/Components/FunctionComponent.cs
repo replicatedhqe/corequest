@@ -19,12 +19,14 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using net.r_eg.vsSBE.SBEScripts.Dom;
 
 namespace net.r_eg.vsSBE.SBEScripts.Components
 {
     /// <summary>
     /// Mixed supported functions
     /// </summary>
+    [Definition("Func", "Mixed functions")]
     public class FunctionComponent: Component, IComponent
     {
         /// <summary>
@@ -32,7 +34,7 @@ namespace net.r_eg.vsSBE.SBEScripts.Components
         /// </summary>
         public override string Condition
         {
-            get { return "[Func "; }
+            get { return "Func "; }
         }
 
         /// <summary>

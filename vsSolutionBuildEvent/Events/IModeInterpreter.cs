@@ -15,11 +15,16 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
+using System;
+using System.Runtime.InteropServices;
+using net.r_eg.vsSBE.Events.Commands;
+
 namespace net.r_eg.vsSBE.Events
 {
     /// <summary>
     /// Processing with streaming tools
     /// </summary>
+    [Guid("DEF30B20-9A0B-41FC-97DD-E95BA770FDB0")]
     public interface IModeInterpreter: ICommand
     {
         /// <summary>

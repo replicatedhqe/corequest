@@ -28,68 +28,45 @@
 
 namespace net.r_eg.vsSBE.SBEScripts.Components
 {
-    /// <typeparam name="T">result type for 'parse' method</typeparam>
-    public interface IComponent<T>
+    public interface IComponent
     {
         /// <summary>
-        /// Used type from available components
+        /// Ability to work with data for component
         /// </summary>
-        ComponentType Type { get; }
+        string Condition { get; }
 
         /// <summary>
-        /// Handling with current type
+        /// Using regex engine for property - condition
+        /// </summary>
+        bool CRegex { get; }
+
+        /// <summary>
+        /// Activation status
+        /// </summary>
+        bool Enabled { get; set; }
+
+        /// <summary>
+        /// Flag of required post-processing with MSBuild core.
+        /// In general, some components can require immediate processing with evaluation, before passing control to next level
+        /// (e.g. FileComponent etc.) For such components need additional flag about allowed processing, if this used of course...
+        /// </summary>
+        bool PostProcessingMSBuild { get; set; }
+
+        /// <summary>
+        /// Should be located before deepening or not
+        /// </summary>
+        bool BeforeDeepen { get; }
+
+        /// <summary>
+        /// Forced post analysis or not
+        /// </summary>
+        bool PostParse { get; }
+
+        /// <summary>
+        /// Handler for current data
         /// </summary>
         /// <param name="data">mixed data</param>
         /// <returns>prepared and evaluated data</returns>
-        T parse(string data);
-    }
-    /// <summary>
-    /// IComponent&lt;T&gt; By default
-    /// </summary>
-    public interface IComponent: IComponent<string> { }
-
-
-    /// <summary>
-    /// Type of available components
-    /// </summary>
-    public enum ComponentType
-    {
-        /// <summary>
-        /// All internal operation with vsSBE
-        /// </summary>
-        Internal,
-        /// <summary>
-        /// For work with User-Variables
-        /// </summary>
-        UserVariable,
-        /// <summary>
-        /// Any supported comments with scripts
-        /// </summary>
-        Comment,
-        /// <summary>
-        /// Conditions in scripts
-        /// </summary>
-        Condition,
-        /// <summary>
-        /// Mixed supported functions
-        /// </summary>
-        Function,
-        /// <summary>
-        /// For work with OWP
-        /// </summary>
-        OWP,
-        /// <summary>
-        /// For work with DTE
-        /// </summary>
-        DTE,
-        /// <summary>
-        /// Support file operations
-        /// I/O, call, etc.
-        /// </summary>
-        File,
-        /// <summary>
-        /// Components of building
-        /// </summary>
-        Build,
+        string parse(string data);
     }
 }

@@ -21,7 +21,7 @@ Copyright (c) 2013-2024  Denis Kuzmin <x-3F@outlook.com> github/3F
 
 [![Build history](https://buildstats.info/appveyor/chart/3Fs/Onetime?buildCount=20&showStats=true)](https://ci.appveyor.com/project/3Fs/Onetime/history)
 
-# Pokemon
+# achea
 
 Advanced handler of the most **events** from MS Visual Studio & MSBuild tools. Full control and flexible multi-**actions** for basic pre/post events and other additional such as:
 

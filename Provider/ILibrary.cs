@@ -24,6 +24,7 @@
 
 using System;
 using System.Runtime.InteropServices;
+using net.r_eg.vsSBE.Bridge;
 
 namespace net.r_eg.vsSBE.Provider
 {
@@ -48,16 +49,21 @@ namespace net.r_eg.vsSBE.Provider
         /// <summary>
         /// All public events of used library
         /// </summary>
-        Bridge.IEvent Event { get; }
+        IEvent Event { get; }
 
         /// <summary>
         /// The Build operations of used library
         /// </summary>
-        Bridge.IBuild Build { get; }
+        IBuild Build { get; }
 
         /// <summary>
         /// Settings of used library
         /// </summary>
         Bridge.ISettings Settings { get; }
+
+        /// <summary>
+        /// Entry point for core library
+        /// </summary>
+        IEntryPointCore EntryPoint { get; }
     }
 }

@@ -15,17 +15,19 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
+using System;
+
 namespace net.r_eg.vsSBE.API
 {
     public class Settings: Bridge.ISettings
     {
         /// <summary>
-        /// Access to the debug mode
+        /// Flag of Debug mode
         /// </summary>
         public bool DebugMode
         {
-            get { return vsSBE.Settings.debugMode; }
-            set { vsSBE.Settings.debugMode = value; }
+            get;
+            set;
         }
     }
 }

@@ -31,7 +31,7 @@ namespace net.r_eg.vsSBE.Bridge
     public interface ISettings
     {
         /// <summary>
-        /// Switch the debug mode of the main library
+        /// Control of debug mode.
         /// </summary>
         bool DebugMode { get; set; }
     }

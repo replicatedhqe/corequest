@@ -1,5 +1,5 @@
 ﻿/*
- * Copyright (c) 2013-2014  Denis Kuzmin (reg) <entry.reg@gmail.com>
+ * Copyright (c) 2013-2015  Denis Kuzmin (reg) <entry.reg@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Lesser General Public License as published by
@@ -16,17 +16,27 @@
 */
 
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 
 namespace net.r_eg.vsSBE.Exceptions
 {
     public class SBEException: NotSupportedException
     {
-        public SBEException() {}
-        public SBEException(string message): base(message) {}
-        public SBEException(string message, Exception innerException): base(message, innerException) {}
+        public SBEException()
+        {
+
+        }
+
+        public SBEException(string message)
+            : base(message)
+        {
+
+        }
+
+        public SBEException(string message, Exception innerException)
+            : base(message, innerException)
+        {
+
+        }
 
         public SBEException(string message, params object[] args)
             : base(format(ref message, args))
@@ -44,43 +54,5 @@ namespace net.r_eg.vsSBE.Exceptions
         {
             return String.Format(message, args);
         }
-    }
-
-    public class IncorrectSyntaxException: SBEException
-    {
-        public IncorrectSyntaxException(string message): base(message) {}
-        public IncorrectSyntaxException(string message, params object[] args): base(message, args) {}
-    }
-
-    public class MismatchException: SBEException
-    {
-        public MismatchException(string message): base(message) {}
-        public MismatchException(string message, params object[] args): base(message, args) {}
-    }
-
-    public class InvalidArgumentException: SBEException
-    {
-        public InvalidArgumentException(string message): base(message) {}
-        public InvalidArgumentException(string message, params object[] args): base(message, args) {}
-    }
-
-    public class LimitException: SBEException
-    {
-        public LimitException(string message): base(message) {}
-        public LimitException(string message, params object[] args): base(message, args) {}
-    }
-
-    public class NotFoundException: SBEException
-    {
-        public NotFoundException(string message): base(message) {}
-        public NotFoundException(string message, params object[] args): base(message, args) {}
-    }
-
-    public class ComponentException: SBEException
-    {
-        public ComponentException(string message): base(message) {}
-        public ComponentException(string message, Exception innerException): base(message, innerException) {}
-        public ComponentException(string message, params object[] args): base(message, args) {}
-        public ComponentException(string message, Exception innerException, params object[] args): base(message, innerException, args) {}
     }
 }

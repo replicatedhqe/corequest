@@ -1,5 +1,5 @@
 ﻿/*
- * Copyright (c) 2013-2014  Denis Kuzmin (reg) <entry.reg@gmail.com>
+ * Copyright (c) 2013-2015  Denis Kuzmin (reg) <entry.reg@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Lesser General Public License as published by
@@ -15,53 +15,22 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 using net.r_eg.vsSBE.Exceptions;
 
 namespace net.r_eg.vsSBE.SBEScripts.Exceptions
 {
     public class ScriptException: SBEException
     {
-        public ScriptException(string message): base(message) {}
-        public ScriptException(string message, params object[] args): base(message, args) {}
-    }
+        public ScriptException(string message)
+            : base(message)
+        {
 
-    public class SelectorMismatchException: ScriptException
-    {
-        public SelectorMismatchException(string message): base(message) {}
-        public SelectorMismatchException(string message, params object[] args): base(message, args) {}
-    }
+        }
 
-    public class SyntaxIncorrectException: ScriptException
-    {
-        public SyntaxIncorrectException(string message): base(message) {}
-        public SyntaxIncorrectException(string message, params object[] args): base(message, args) {}
-    }
+        public ScriptException(string message, params object[] args)
+            : base(message, args)
+        {
 
-    public class SubtypeNotFoundException: ScriptException
-    {
-        public SubtypeNotFoundException(string message): base(message) {}
-        public SubtypeNotFoundException(string message, params object[] args): base(message, args) {}
-    }
-
-    public class OperandNotFoundException: NotFoundException
-    {
-        public OperandNotFoundException(string message): base(message) {}
-        public OperandNotFoundException(string message, params object[] args): base(message, args) {}
-    }
-
-    public class OperationNotFoundException: NotFoundException
-    {
-        public OperationNotFoundException(string message) : base(message) { }
-        public OperationNotFoundException(string message, params object[] args): base(message, args) {}
-    }
-
-    public class NotSupportedOperationException: ScriptException
-    {
-        public NotSupportedOperationException(string message): base(message) {}
-        public NotSupportedOperationException(string message, params object[] args): base(message, args) {}
+        }
     }
 }

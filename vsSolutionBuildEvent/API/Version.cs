@@ -15,7 +15,7 @@
  * along with this program.  If not, see <http://www.gnu.org/licenses/>.
 */
 
-using AppVersion = net.r_eg.vsSBE.Version;
+using LibVersion = net.r_eg.vsSBE.Version;
 
 namespace net.r_eg.vsSBE.API
 {
@@ -23,22 +23,22 @@ namespace net.r_eg.vsSBE.API
     {
         public System.Version Number
         {
-            get { return AppVersion.number; }
+            get { return LibVersion.number; }
         }
 
         public string BranchName
         {
-            get { return AppVersion.branchName; }
+            get { return LibVersion.branchName; }
         }
 
         public string BranchSha1
         {
-            get { return AppVersion.branchSha1; }
+            get { return LibVersion.branchSha1; }
         }
 
         public string BranchRevCount
         {
-            get { return AppVersion.branchRevCount; }
+            get { return LibVersion.branchRevCount; }
         }
     }
 }

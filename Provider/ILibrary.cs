@@ -50,5 +50,10 @@ namespace net.r_eg.vsSBE.Provider
         /// The Build operations of used library
         /// </summary>
         Bridge.IBuild Build { get; }
+
+        /// <summary>
+        /// Settings of used library
+        /// </summary>
+        Bridge.ISettings Settings { get; }
     }
 }

@@ -30,5 +30,23 @@ namespace net.r_eg.vsSBE.Receiver.Output
             get;
             set;
         }
+
+        /// <summary>
+        /// Guid string of pane
+        /// </summary>
+        public string Guid
+        {
+            get;
+            set;
+        }
+
+        /// <summary>
+        /// Name of item pane
+        /// </summary>
+        public string Item
+        {
+            get;
+            set;
+        }
     }
 }

@@ -31,10 +31,5 @@ namespace net.r_eg.vsSBE.Events
         /// Hiding of processing or not
         /// </summary>
         bool Hidden { get; set; }
-
-        /// <summary>
-        /// Closing the window with result or not
-        /// </summary>
-        bool KeepWindow { get; set; }
     }
 }

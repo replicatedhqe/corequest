@@ -16,6 +16,7 @@
 */
 
 using System;
+using net.r_eg.vsSBE.Configuration;
 using net.r_eg.vsSBE.SBEScripts;
 
 namespace net.r_eg.vsSBE.API
@@ -46,5 +47,10 @@ namespace net.r_eg.vsSBE.API
         /// Binder of action
         /// </summary>
         Actions.Connection Action { get; }
+
+        /// <summary>
+        /// Manager of configurations.
+        /// </summary>
+        IManager ConfigManager { get; }
     }
 }

@@ -1,5 +1,5 @@
 ﻿/*
- * Copyright (c) 2013-2014  Denis Kuzmin (reg) <entry.reg@gmail.com>
+ * Copyright (c) 2013-2015  Denis Kuzmin (reg) <entry.reg@gmail.com>
  *
  * This program is free software: you can redistribute it and/or modify
  * it under the terms of the GNU Lesser General Public License as published by
@@ -18,17 +18,12 @@
 namespace net.r_eg.vsSBE.Events
 {
     /// <summary>
-    /// Processing with Environment of Visual Studio
+    /// Processing with environment of Visual Studio
     /// </summary>
-    public interface IModeOperation
+    public interface IModeOperation: ICommandArray
     {
         /// <summary>
-        /// Command (Atomic DTE operation) for handling
-        /// </summary>
-        string[] Command { get; set; }
-
-        /// <summary>
-        /// Single caption for atomic commands
+        /// Caption for atomic commands
         /// </summary>
         string Caption { get; set; }
 

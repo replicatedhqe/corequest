@@ -94,7 +94,6 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <None Include=".version" />
     <None Include="$(SolutionDir)\tools\gnt.bat">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>

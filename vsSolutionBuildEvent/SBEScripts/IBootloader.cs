@@ -23,9 +23,14 @@ namespace net.r_eg.vsSBE.SBEScripts
     public interface IBootloader
     {
         /// <summary>
-        /// All registered components
+        /// All enabled from the registered components
         /// </summary>
         IEnumerable<IComponent> Components { get; }
+
+        /// <summary>
+        /// All registered components
+        /// </summary>
+        IEnumerable<IComponent> ComponentsAll { get; }
 
         /// <summary>
         /// Operations with environment

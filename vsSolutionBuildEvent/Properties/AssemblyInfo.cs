@@ -12,7 +12,7 @@ using net.r_eg.vsSBE;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("vsSolutionBuildEvent")]
-[assembly: AssemblyCopyright("")]
+[assembly: AssemblyCopyright("Denis Kuzmin (reg) <entry.reg@gmail.com>")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 [assembly: NeutralResourcesLanguage("en-US")]

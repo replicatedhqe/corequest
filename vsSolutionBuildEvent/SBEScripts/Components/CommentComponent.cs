@@ -53,8 +53,9 @@ namespace net.r_eg.vsSBE.SBEScripts.Components
         /// <returns>prepared and evaluated data</returns>
         public string parse(string data)
         {
-            Match m = Regex.Match(data, String.Format(@"^\[{0}\]", RPattern.DoubleQuotesContent), 
-                                        RegexOptions.IgnorePatternWhitespace | RegexOptions.Multiline);
+            Match m = Regex.Match(data, 
+                                    String.Format(@"^\[{0}\]", RPattern.DoubleQuotesContent), 
+                                    RegexOptions.IgnorePatternWhitespace);
 
             if(!m.Success) {
                 throw new SyntaxIncorrectException("Failed CommentComponent - '{0}'", data);

@@ -84,5 +84,10 @@ namespace reg.ext.vsSolutionBuildEvent
         /// Wait until terminates script handling
         /// </summary>
         bool waitForExit { get; set; }
+
+        /// <summary>
+        /// support of MSBuild environment variables (properties)
+        /// </summary>
+        bool parseVariablesMSBuild { get; set; }
     }
 }

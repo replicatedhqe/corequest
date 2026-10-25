@@ -54,7 +54,7 @@ namespace net.r_eg.vsSBE
             }
         }
 
-        public static void setWorkPath(string path)
+        public static void setWorkingPath(string path)
         {
             _workingPath = path;
         }

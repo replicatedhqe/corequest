@@ -26,10 +26,7 @@
  * DEALINGS IN THE SOFTWARE. 
 */
 
-using System;
 using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 
 namespace net.r_eg.vsSBE
 {
@@ -70,5 +67,10 @@ namespace net.r_eg.vsSBE
         /// </summary>
         /// <param name="name">Property name</param>
         string getSolutionGlobalProperty(string name);
+
+        /// <summary>
+        /// DTE context
+        /// </summary>
+        EnvDTE80.DTE2 DTE2 { get; }
     }
 }

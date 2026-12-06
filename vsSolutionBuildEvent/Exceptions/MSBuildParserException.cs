@@ -39,13 +39,13 @@ namespace net.r_eg.vsSBE.Exceptions
         public MSBProjectNotFoundException(string message, params object[] args): base(message, args) {}
     }
 
-    public class MSBPropertyNotFoundException: SBEException
+    public class MSBPropertyNotFoundException: MSBProjectNotFoundException
     {
         public MSBPropertyNotFoundException(string message): base(message) {}
         public MSBPropertyNotFoundException(string message, params object[] args): base(message, args) {}
     }
 
-    public class MSBPropertyParseException: SBEException
+    public class MSBPropertyParseException: MSBProjectNotFoundException
     {
         public MSBPropertyParseException(string message): base(message) {}
         public MSBPropertyParseException(string message, params object[] args): base(message, args) {}

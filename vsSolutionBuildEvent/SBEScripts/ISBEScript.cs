@@ -26,45 +26,10 @@
  * DEALINGS IN THE SOFTWARE. 
 */
 
-using System.Collections.Generic;
-
 namespace net.r_eg.vsSBE.SBEScripts
 {
-    public interface ISBEScript
+    public interface ISBEScript: IUserVariable
     {
-        /// <summary>
-        /// Getting user-defined variable
-        /// </summary>
-        /// <param name="name">variable name</param>
-        /// <param name="project">project name</param>
-        /// <returns>evaluated value of variable</returns>
-        string getVariable(string name, string project);
-
-        /// <summary>
-        /// Defines user-variable
-        /// </summary>
-        /// <param name="name">variable name</param>
-        /// <param name="project">project name</param>
-        /// <param name="value">mixed string</param>
-        void setVariable(string name, string project, string value);
-
-        /// <summary>
-        /// Removes user-variable
-        /// </summary>
-        /// <param name="name">variable name</param>
-        /// <param name="project">project name</param>
-        void unsetVariable(string name, string project);
-
-        /// <summary>
-        /// Removes all user-variables
-        /// </summary>
-        void unsetVariables();
-
-        /// <summary>
-        /// Exposes the enumerator for defined names of user-variables
-        /// </summary>
-        IEnumerable<string> Variables { get; }
-
         /// <summary>
         /// Handler of mixed data SBE-Scripts
         /// </summary>

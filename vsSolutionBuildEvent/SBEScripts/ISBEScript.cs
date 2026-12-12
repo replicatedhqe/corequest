@@ -28,7 +28,7 @@
 
 namespace net.r_eg.vsSBE.SBEScripts
 {
-    public interface ISBEScript: IUserVariable
+    public interface ISBEScript
     {
         /// <summary>
         /// Handler of mixed data SBE-Scripts
